@@ -32,7 +32,7 @@ Bộ dữ liệu gốc từ cuộc thi [IEEE-CIS Fraud Detection trên Kaggle](h
 | Baseline (tham số mặc định hợp lý) | 0.9128 | 0.5361 | 0.9012 ± 0.0136 |
 | Optuna | 0.9133 | 0.5315 | 0.9061 ± 0.0138 |
 
-Việc tối ưu tham số chưa giúp cải thiện điểm CV trung bình và giảm nhẹ độ lệch chuẩn giữa các fold.
+CV AUC tăng nhẹ nhưng nằm trong nhiễu giữa các fold, độ lệch chuẩn không giảm (0.0136 → 0.0138), PR-AUC trên val giảm nhẹ, nên Optuna 10 trial chưa chứng minh được cải thiện rõ ràng.
 
 ### 4.1 Kết quả trên Kaggle Leaderboard
  
