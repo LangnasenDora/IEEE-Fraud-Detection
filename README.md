@@ -30,9 +30,9 @@ Bộ dữ liệu gốc từ cuộc thi [IEEE-CIS Fraud Detection trên Kaggle](h
 | Mô hình | Validation AUC | Validation PR-AUC | CV AUC (4-fold) |
 |---|---|---|---|
 | Baseline (tham số mặc định hợp lý) | 0.9128 | 0.5361 | 0.9012 ± 0.0136 |
-| Sau tối ưu Optuna | 0.9133 | 0.5315 | 0.9061 ± 0.0138 |
+| Optuna | 0.9133 | 0.5315 | 0.9061 ± 0.0138 |
 
-Việc tối ưu tham số giúp cải thiện điểm CV trung bình và giảm nhẹ độ lệch chuẩn giữa các fold, cho thấy mô hình ổn định hơn theo thời gian.
+Việc tối ưu tham số chưa giúp cải thiện điểm CV trung bình và giảm nhẹ độ lệch chuẩn giữa các fold.
 
 ### 4.1 Kết quả trên Kaggle Leaderboard
  
